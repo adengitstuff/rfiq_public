@@ -17,7 +17,7 @@ Reached a really critical breakthrough, trying out really fun, epic diffusion st
 This is a project where I'm trying out tons of ideas, I might keep a list of running papers that I'm using to give credit to the epic open research that's available. Here is one paper that I'm thinking of integrating in, and trying to understand and adapt right now:
 
 **From De-Noising to De-Channeling:  Integrating Physical Channel Priors into
-Diffusion Models for Radio Signal Understanding**
+Diffusion Models for Radio Signal Understanding** (Thank you Liu et. al, ICLR '26)
 
 https://openreview.net/pdf?id=NUerSGt9wn
 
